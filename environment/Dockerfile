@@ -6,4 +6,4 @@ WORKDIR /app
 
 COPY access.log /app/access.log
 
-# Intentionally omit solution_hint.py because it leaks the reference solution.
+# Intentionally omitted the copying of solution_hint.py because it leaks the reference solution.
